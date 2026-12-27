@@ -1,10 +1,10 @@
 # Evidence: Energy Pilot caps guessed prices at the dearest known price, so it never charges at 0.08 EUR/kWh before a dearer Monday
 
-2026-12-27 (Sunday), 11:45 local = 09:45Z, all times **UTC** here. No addresses, serial numbers, tokens or location.
+2026-12-27 (Sunday) 09:45Z, all times **UTC**. No addresses, serial numbers, tokens or location.
 
 ## What happened
 - Battery 19 %, Energy Pilot v1.52.2 in Control, minimum level 20 %, grid charging allowed, learned round trip 75 %, wear 0.011 EUR/kWh.
-- Weekend price 0.080-0.095 EUR/kWh until Monday 07:00 local; Monday, after the step to the day tariff, 0.14-0.19 (Energy Pilot's own guess, the day-ahead prices were not out yet; the price sensor had nothing after Sunday 22:45Z).
+- Weekend price 0.080-0.095 EUR/kWh until Monday 05:00Z; Monday, after the step to the day tariff, 0.14-0.19 (Energy Pilot's own guess, the day-ahead prices were not out yet; the price sensor had nothing after Sunday 22:45Z).
 - Energy Pilot: `AT_MIN - Battery at its minimum - charging doesn't pay right now`, plan flat at 19 % for 37 hours, `saving 0.0`.
 - Reason: the planner does not see 0.14-0.19 for Monday. `engine.py known_first()` (v1.52.2 lines 115-121, used at line 3051) caps every guessed ("est") price at the dearest KNOWN price ahead. On a Sunday the dearest known price is a weekend price (0.095), so Monday is planned at a flat 0.095.
 
