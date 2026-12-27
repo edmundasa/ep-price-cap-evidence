@@ -1,0 +1,9 @@
+1) known_first(): Monday 05:00, 07:00, 09:00 UTC, price shown in the app -> price the plan counts on
+   2026-12-28T05:00Z: app 0.143 -> plan 0.095   (dearest known price: 0.095)
+   2026-12-28T07:00Z: app 0.184 -> plan 0.095   (dearest known price: 0.095)
+   2026-12-28T09:00Z: app 0.185 -> plan 0.095   (dearest known price: 0.095)
+2) plan_battery() from 19 % (min 20 %), grid charging allowed
+   prices the plan counted on (capped)            end value 0.068: grid-charge steps   0, highest level  19 %, saving vs no battery +0.00
+   prices the plan counted on (capped)            end value 0.093: grid-charge steps   0, highest level  19 %, saving vs no battery +0.00
+   prices the app shows for tomorrow (not capped) end value 0.068: grid-charge steps  36, highest level 100 %, saving vs no battery +0.38
+   prices the app shows for tomorrow (not capped) end value 0.093: grid-charge steps  36, highest level 100 %, saving vs no battery +0.38

@@ -1,0 +1,1061 @@
+{
+ "note": "Home Assistant price sensor had no prices after 2026-12-27T22:45Z yet (day-ahead prices come out about 11:00-12:00Z); everything after that is Energy Pilot's own estimate. All times UTC.",
+ "start_soc": 19.0,
+ "battery": {
+  "capacity_kwh": 18.3,
+  "max_charge_kw": 12.0,
+  "max_discharge_kw": 3.0,
+  "min_soc": 20.0,
+  "max_soc": 100.0,
+  "grid_max_soc": 100.0,
+  "efficiency": 0.75,
+  "grid_charge": true,
+  "import_limit_kw": 18.0,
+  "wear": 0.011,
+  "calm": true,
+  "taper": [
+   [
+    85.0,
+    0.93
+   ],
+   [
+    90.0,
+    0.51
+   ],
+   [
+    95.0,
+    0.51
+   ],
+   [
+    98.0,
+    0.4
+   ]
+  ]
+ },
+ "engine_reported": {
+  "decision": "AT_MIN (Battery at its minimum - charging doesn't pay right now)",
+  "worth_per_stored_kwh": 0.0677,
+  "saving": 0.0,
+  "price_info": {
+   "estimated_hours": 23
+  },
+  "version": "v1.52.2"
+ },
+ "rows": [
+  {
+   "t_utc": "2026-12-27T09:45Z",
+   "price_plan_uses": 0.0799,
+   "price_app_shows": 0.08,
+   "house_kwh": 0.395,
+   "sun_kwh": 0.026
+  },
+  {
+   "t_utc": "2026-12-27T10:00Z",
+   "price_plan_uses": 0.0799,
+   "price_app_shows": 0.08,
+   "house_kwh": 0.457,
+   "sun_kwh": 0.03
+  },
+  {
+   "t_utc": "2026-12-27T10:15Z",
+   "price_plan_uses": 0.08,
+   "price_app_shows": 0.08,
+   "house_kwh": 0.457,
+   "sun_kwh": 0.03
+  },
+  {
+   "t_utc": "2026-12-27T10:30Z",
+   "price_plan_uses": 0.0805,
+   "price_app_shows": 0.08,
+   "house_kwh": 0.457,
+   "sun_kwh": 0.03
+  },
+  {
+   "t_utc": "2026-12-27T10:45Z",
+   "price_plan_uses": 0.0805,
+   "price_app_shows": 0.08,
+   "house_kwh": 0.457,
+   "sun_kwh": 0.03
+  },
+  {
+   "t_utc": "2026-12-27T11:00Z",
+   "price_plan_uses": 0.0816,
+   "price_app_shows": 0.082,
+   "house_kwh": 0.51,
+   "sun_kwh": 0.028
+  },
+  {
+   "t_utc": "2026-12-27T11:15Z",
+   "price_plan_uses": 0.0816,
+   "price_app_shows": 0.082,
+   "house_kwh": 0.51,
+   "sun_kwh": 0.028
+  },
+  {
+   "t_utc": "2026-12-27T11:30Z",
+   "price_plan_uses": 0.0828,
+   "price_app_shows": 0.082,
+   "house_kwh": 0.51,
+   "sun_kwh": 0.028
+  },
+  {
+   "t_utc": "2026-12-27T11:45Z",
+   "price_plan_uses": 0.0832,
+   "price_app_shows": 0.082,
+   "house_kwh": 0.51,
+   "sun_kwh": 0.028
+  },
+  {
+   "t_utc": "2026-12-27T12:00Z",
+   "price_plan_uses": 0.0831,
+   "price_app_shows": 0.084,
+   "house_kwh": 0.576,
+   "sun_kwh": 0.016
+  },
+  {
+   "t_utc": "2026-12-27T12:15Z",
+   "price_plan_uses": 0.0847,
+   "price_app_shows": 0.084,
+   "house_kwh": 0.576,
+   "sun_kwh": 0.016
+  },
+  {
+   "t_utc": "2026-12-27T12:30Z",
+   "price_plan_uses": 0.0847,
+   "price_app_shows": 0.084,
+   "house_kwh": 0.576,
+   "sun_kwh": 0.016
+  },
+  {
+   "t_utc": "2026-12-27T12:45Z",
+   "price_plan_uses": 0.085,
+   "price_app_shows": 0.084,
+   "house_kwh": 0.576,
+   "sun_kwh": 0.016
+  },
+  {
+   "t_utc": "2026-12-27T13:00Z",
+   "price_plan_uses": 0.0846,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.587,
+   "sun_kwh": 0.005
+  },
+  {
+   "t_utc": "2026-12-27T13:15Z",
+   "price_plan_uses": 0.0847,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.587,
+   "sun_kwh": 0.005
+  },
+  {
+   "t_utc": "2026-12-27T13:30Z",
+   "price_plan_uses": 0.0859,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.587,
+   "sun_kwh": 0.005
+  },
+  {
+   "t_utc": "2026-12-27T13:45Z",
+   "price_plan_uses": 0.086,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.587,
+   "sun_kwh": 0.005
+  },
+  {
+   "t_utc": "2026-12-27T14:00Z",
+   "price_plan_uses": 0.0858,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.409,
+   "sun_kwh": 0.002
+  },
+  {
+   "t_utc": "2026-12-27T14:15Z",
+   "price_plan_uses": 0.086,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.409,
+   "sun_kwh": 0.002
+  },
+  {
+   "t_utc": "2026-12-27T14:30Z",
+   "price_plan_uses": 0.0861,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.409,
+   "sun_kwh": 0.002
+  },
+  {
+   "t_utc": "2026-12-27T14:45Z",
+   "price_plan_uses": 0.0869,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.409,
+   "sun_kwh": 0.002
+  },
+  {
+   "t_utc": "2026-12-27T15:00Z",
+   "price_plan_uses": 0.0895,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.519,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T15:15Z",
+   "price_plan_uses": 0.0903,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.519,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T15:30Z",
+   "price_plan_uses": 0.0908,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.519,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T15:45Z",
+   "price_plan_uses": 0.0944,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.519,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T16:00Z",
+   "price_plan_uses": 0.0944,
+   "price_app_shows": 0.095,
+   "house_kwh": 0.575,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T16:15Z",
+   "price_plan_uses": 0.0956,
+   "price_app_shows": 0.095,
+   "house_kwh": 0.575,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T16:30Z",
+   "price_plan_uses": 0.0951,
+   "price_app_shows": 0.095,
+   "house_kwh": 0.575,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T16:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.095,
+   "house_kwh": 0.575,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T17:00Z",
+   "price_plan_uses": 0.0944,
+   "price_app_shows": 0.094,
+   "house_kwh": 0.421,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T17:15Z",
+   "price_plan_uses": 0.0936,
+   "price_app_shows": 0.094,
+   "house_kwh": 0.421,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T17:30Z",
+   "price_plan_uses": 0.0943,
+   "price_app_shows": 0.094,
+   "house_kwh": 0.421,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T17:45Z",
+   "price_plan_uses": 0.0936,
+   "price_app_shows": 0.094,
+   "house_kwh": 0.421,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T18:00Z",
+   "price_plan_uses": 0.0956,
+   "price_app_shows": 0.092,
+   "house_kwh": 0.381,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T18:15Z",
+   "price_plan_uses": 0.0946,
+   "price_app_shows": 0.092,
+   "house_kwh": 0.381,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T18:30Z",
+   "price_plan_uses": 0.0905,
+   "price_app_shows": 0.092,
+   "house_kwh": 0.381,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T18:45Z",
+   "price_plan_uses": 0.0869,
+   "price_app_shows": 0.092,
+   "house_kwh": 0.381,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T19:00Z",
+   "price_plan_uses": 0.086,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.322,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T19:15Z",
+   "price_plan_uses": 0.0859,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.322,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T19:30Z",
+   "price_plan_uses": 0.0861,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.322,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T19:45Z",
+   "price_plan_uses": 0.086,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.322,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T20:00Z",
+   "price_plan_uses": 0.0869,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.296,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T20:15Z",
+   "price_plan_uses": 0.0868,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.296,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T20:30Z",
+   "price_plan_uses": 0.086,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.296,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T20:45Z",
+   "price_plan_uses": 0.0847,
+   "price_app_shows": 0.086,
+   "house_kwh": 0.296,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T21:00Z",
+   "price_plan_uses": 0.0859,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.336,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T21:15Z",
+   "price_plan_uses": 0.0848,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.336,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T21:30Z",
+   "price_plan_uses": 0.0847,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.336,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T21:45Z",
+   "price_plan_uses": 0.0847,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.336,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T22:00Z",
+   "price_plan_uses": 0.0847,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.446,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T22:15Z",
+   "price_plan_uses": 0.0847,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.446,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T22:30Z",
+   "price_plan_uses": 0.0847,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.446,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T22:45Z",
+   "price_plan_uses": 0.0847,
+   "price_app_shows": 0.085,
+   "house_kwh": 0.446,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T23:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.094,
+   "house_kwh": 0.463,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T23:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.094,
+   "house_kwh": 0.463,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T23:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.094,
+   "house_kwh": 0.463,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-27T23:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.094,
+   "house_kwh": 0.463,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T00:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.093,
+   "house_kwh": 0.457,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T00:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.093,
+   "house_kwh": 0.457,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T00:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.093,
+   "house_kwh": 0.457,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T00:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.093,
+   "house_kwh": 0.457,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T01:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.517,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T01:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.517,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T01:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.517,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T01:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.517,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T02:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.089,
+   "house_kwh": 0.539,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T02:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.089,
+   "house_kwh": 0.539,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T02:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.089,
+   "house_kwh": 0.539,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T02:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.089,
+   "house_kwh": 0.539,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T03:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.596,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T03:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.596,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T03:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.596,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T03:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.091,
+   "house_kwh": 0.596,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T04:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.093,
+   "house_kwh": 0.624,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T04:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.093,
+   "house_kwh": 0.624,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T04:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.093,
+   "house_kwh": 0.624,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T04:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.093,
+   "house_kwh": 0.624,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T05:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.143,
+   "house_kwh": 0.419,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T05:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.143,
+   "house_kwh": 0.419,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T05:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.143,
+   "house_kwh": 0.419,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T05:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.143,
+   "house_kwh": 0.419,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T06:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.175,
+   "house_kwh": 0.323,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T06:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.175,
+   "house_kwh": 0.323,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T06:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.175,
+   "house_kwh": 0.323,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T06:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.175,
+   "house_kwh": 0.323,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T07:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.184,
+   "house_kwh": 0.257,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T07:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.184,
+   "house_kwh": 0.257,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T07:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.184,
+   "house_kwh": 0.257,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T07:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.184,
+   "house_kwh": 0.257,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T08:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.188,
+   "house_kwh": 0.263,
+   "sun_kwh": 0.011
+  },
+  {
+   "t_utc": "2026-12-28T08:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.188,
+   "house_kwh": 0.263,
+   "sun_kwh": 0.011
+  },
+  {
+   "t_utc": "2026-12-28T08:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.188,
+   "house_kwh": 0.263,
+   "sun_kwh": 0.011
+  },
+  {
+   "t_utc": "2026-12-28T08:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.188,
+   "house_kwh": 0.263,
+   "sun_kwh": 0.011
+  },
+  {
+   "t_utc": "2026-12-28T09:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.185,
+   "house_kwh": 0.284,
+   "sun_kwh": 0.015
+  },
+  {
+   "t_utc": "2026-12-28T09:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.185,
+   "house_kwh": 0.284,
+   "sun_kwh": 0.015
+  },
+  {
+   "t_utc": "2026-12-28T09:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.185,
+   "house_kwh": 0.284,
+   "sun_kwh": 0.015
+  },
+  {
+   "t_utc": "2026-12-28T09:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.185,
+   "house_kwh": 0.284,
+   "sun_kwh": 0.015
+  },
+  {
+   "t_utc": "2026-12-28T10:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.18,
+   "house_kwh": 0.301,
+   "sun_kwh": 0.027
+  },
+  {
+   "t_utc": "2026-12-28T10:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.18,
+   "house_kwh": 0.301,
+   "sun_kwh": 0.027
+  },
+  {
+   "t_utc": "2026-12-28T10:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.18,
+   "house_kwh": 0.301,
+   "sun_kwh": 0.027
+  },
+  {
+   "t_utc": "2026-12-28T10:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.18,
+   "house_kwh": 0.301,
+   "sun_kwh": 0.027
+  },
+  {
+   "t_utc": "2026-12-28T11:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.183,
+   "house_kwh": 0.298,
+   "sun_kwh": 0.038
+  },
+  {
+   "t_utc": "2026-12-28T11:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.183,
+   "house_kwh": 0.298,
+   "sun_kwh": 0.038
+  },
+  {
+   "t_utc": "2026-12-28T11:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.183,
+   "house_kwh": 0.298,
+   "sun_kwh": 0.038
+  },
+  {
+   "t_utc": "2026-12-28T11:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.183,
+   "house_kwh": 0.298,
+   "sun_kwh": 0.038
+  },
+  {
+   "t_utc": "2026-12-28T12:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.177,
+   "house_kwh": 0.295,
+   "sun_kwh": 0.021
+  },
+  {
+   "t_utc": "2026-12-28T12:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.177,
+   "house_kwh": 0.295,
+   "sun_kwh": 0.021
+  },
+  {
+   "t_utc": "2026-12-28T12:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.177,
+   "house_kwh": 0.295,
+   "sun_kwh": 0.021
+  },
+  {
+   "t_utc": "2026-12-28T12:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.177,
+   "house_kwh": 0.295,
+   "sun_kwh": 0.021
+  },
+  {
+   "t_utc": "2026-12-28T13:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.181,
+   "house_kwh": 0.31,
+   "sun_kwh": 0.006
+  },
+  {
+   "t_utc": "2026-12-28T13:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.181,
+   "house_kwh": 0.31,
+   "sun_kwh": 0.006
+  },
+  {
+   "t_utc": "2026-12-28T13:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.181,
+   "house_kwh": 0.31,
+   "sun_kwh": 0.006
+  },
+  {
+   "t_utc": "2026-12-28T13:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.181,
+   "house_kwh": 0.31,
+   "sun_kwh": 0.006
+  },
+  {
+   "t_utc": "2026-12-28T14:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.182,
+   "house_kwh": 0.308,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T14:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.182,
+   "house_kwh": 0.308,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T14:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.182,
+   "house_kwh": 0.308,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T14:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.182,
+   "house_kwh": 0.308,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T15:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.192,
+   "house_kwh": 0.424,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T15:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.192,
+   "house_kwh": 0.424,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T15:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.192,
+   "house_kwh": 0.424,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T15:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.192,
+   "house_kwh": 0.424,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T16:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.181,
+   "house_kwh": 0.526,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T16:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.181,
+   "house_kwh": 0.526,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T16:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.181,
+   "house_kwh": 0.526,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T16:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.181,
+   "house_kwh": 0.526,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T17:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.173,
+   "house_kwh": 0.382,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T17:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.173,
+   "house_kwh": 0.382,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T17:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.173,
+   "house_kwh": 0.382,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T17:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.173,
+   "house_kwh": 0.382,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T18:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.18,
+   "house_kwh": 0.292,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T18:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.18,
+   "house_kwh": 0.292,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T18:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.18,
+   "house_kwh": 0.292,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T18:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.18,
+   "house_kwh": 0.292,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T19:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.17,
+   "house_kwh": 0.316,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T19:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.17,
+   "house_kwh": 0.316,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T19:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.17,
+   "house_kwh": 0.316,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T19:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.17,
+   "house_kwh": 0.316,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T20:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.158,
+   "house_kwh": 0.326,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T20:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.158,
+   "house_kwh": 0.326,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T20:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.158,
+   "house_kwh": 0.326,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T20:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.158,
+   "house_kwh": 0.326,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T21:00Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.138,
+   "house_kwh": 0.334,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T21:15Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.138,
+   "house_kwh": 0.334,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T21:30Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.138,
+   "house_kwh": 0.334,
+   "sun_kwh": 0.0
+  },
+  {
+   "t_utc": "2026-12-28T21:45Z",
+   "price_plan_uses": 0.095,
+   "price_app_shows": 0.138,
+   "house_kwh": 0.334,
+   "sun_kwh": 0.0
+  }
+ ]
+}
